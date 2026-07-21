@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Surfaces */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 7%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 7%;
+
+    /* Brand */
+    --primary: 335 58% 51%;                /* #CB3974 magenta */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 25 100% 60%;              /* #FF9933 orange */
+    --secondary-foreground: 0 0% 7%;
+
+    --accent: 183 71% 48%;                 /* #24CAD2 cyan */
+    --accent-foreground: 0 0% 7%;
+
+    /* Neutrals */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 39%;          /* #636363 */
+
+    --border: 0 0% 85%;                    /* #D8D8D8 */
+    --input: 0 0% 85%;
+    --ring: 183 71% 48%;                   /* focus ring = cyan */
+
+    /* Semantic */
+    --destructive: 0 72% 51%;              /* #DC2626 */
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;                /* #16A34A */
+    --success-foreground: 0 0% 100%;
+
+    --warning: 25 100% 60%;                /* reuse secondary */
+    --warning-foreground: 0 0% 7%;
+
+    --info: 183 71% 48%;                   /* reuse accent */
+    --info-foreground: 0 0% 7%;
+
+    /* Chart series — rotate in order */
+    --chart-1: 335 58% 51%;                /* magenta */
+    --chart-2: 183 71% 48%;                /* cyan */
+    --chart-3: 25 100% 60%;                /* orange */
+    --chart-4: 303 96% 20%;                /* deep purple */
+    --chart-5: 345 88% 55%;                /* hot pink */
+    --chart-6: 0 0% 39%;                   /* neutral-500 */
+
+    /* Radius */
+    --radius: 0.5rem;                      /* 8px — buttons/cards */
+  }
+
+  .dark {
+    --background: 0 0% 7%;                 /* #121212 */
+    --foreground: 0 0% 96%;                /* #F5F5F5 */
+
+    --card: 0 0% 12%;                      /* #1F1F1F */
+    --card-foreground: 0 0% 96%;
+
+    --popover: 0 0% 16%;                   /* #2A2A2A */
+    --popover-foreground: 0 0% 96%;
+
+    /* Brand — lightened for AA on dark bg */
+    --primary: 333 76% 63%;                /* #E85A94 */
+    --primary-foreground: 0 0% 7%;
+
+    --secondary: 25 100% 60%;
+    --secondary-foreground: 0 0% 7%;
+
+    --accent: 183 71% 48%;
+    --accent-foreground: 0 0% 7%;
+
+    --muted: 0 0% 16%;
+    --muted-foreground: 0 0% 73%;          /* #B9B9B9 */
+
+    --border: 0 0% 25%;                    /* #414141 */
+    --input: 0 0% 25%;
+    --ring: 183 71% 48%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 7%;
+
+    --warning: 25 100% 60%;
+    --warning-foreground: 0 0% 7%;
+
+    --info: 183 71% 48%;
+    --info-foreground: 0 0% 7%;
+
+    --chart-1: 333 76% 63%;
+    --chart-2: 183 71% 48%;
+    --chart-3: 25 100% 60%;
+    --chart-4: 303 96% 40%;
+    --chart-5: 345 88% 60%;
+    --chart-6: 0 0% 73%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground font-sans; }
+  /* Tabular numerals on any numeric context */
+  .tabular, td.numeric, th.numeric { font-variant-numeric: tabular-nums; }
+}
